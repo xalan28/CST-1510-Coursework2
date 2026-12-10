@@ -1,0 +1,4 @@
+alice,$2b$12$MFCuSNQgeVIfSeYujfa3o.aomtqmMLv3EprSW4wnrFgFP7/pN.req
+Alan,$2b$12$nKJx6cuEr.QO7/nyyka1JutA3bg9bi0C8.CRmuRF/Al8Qs85HhE0q
+alice,$2b$12$OZ4Ze2dmaRYN2DaD1EKlmuU13Bg6CHiF0BlE7a4hxnvhT.H0pWuTO
+Alan,$2b$12$ccdMURRJ/iBL3uTAtm.CgeziaUDnZ4CvJ4DxUN4WtL6IaCBITkytS
