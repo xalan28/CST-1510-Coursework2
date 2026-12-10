@@ -9,7 +9,7 @@ import streamlit as st
 
 # --- 1. st.title, st.header, st.write - the basics ------------------
 
-st.title("alans we")
+st.title("alans web")
 st.header("Welcome")
 st.write("This app monitors real repository data.")
 
