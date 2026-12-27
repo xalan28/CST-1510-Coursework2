@@ -1,0 +1,9 @@
+planet,type,distance_million_km,diameter_km,moons
+Mercury,Terrestrial,57.9,4879,0
+Venus,Terrestrial,108.2,12104,0
+Earth,Terrestrial,149.6,12756,1
+Mars,Terrestrial,228.0,6792,2
+Jupiter,Gas Giant,778.5,142984,95
+Saturn,Gas Giant,1432.0,120536,146
+Uranus,Ice Giant,2867.0,51118,28
+Neptune,Ice Giant,4515.0,49528,16
