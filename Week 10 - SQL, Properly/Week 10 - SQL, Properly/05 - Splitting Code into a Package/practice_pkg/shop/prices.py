@@ -4,9 +4,3 @@ def add_vat(price, rate=0.2):
 
 def apply_discount(price, percent):
     return round(price * (1 - percent / 100), 2)
-
-def total(prices):
-    return sum(prices)
-#def total(prices):
-#return sum(prices)
-#adding this because the total functions gets deleted after running the walkthrough 5
